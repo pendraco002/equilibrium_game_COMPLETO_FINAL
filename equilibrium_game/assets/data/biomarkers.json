@@ -1,0 +1,27 @@
+[
+  {
+    "id": "glucose_level",
+    "name": "Nível de Glicose",
+    "homeostaticSystemId": "glicemia",
+    "currentValue": 85.0,
+    "targetValue": 85.0,
+    "isMainIndicator": true
+  },
+  {
+    "id": "blood_ph",
+    "name": "pH do Sangue",
+    "homeostaticSystemId": "ph_sanguineo",
+    "currentValue": 7.4,
+    "targetValue": 7.4,
+    "isMainIndicator": true
+  },
+  {
+    "id": "body_temp",
+    "name": "Temperatura do Corpo",
+    "homeostaticSystemId": "temperatura",
+    "currentValue": 36.5,
+    "targetValue": 36.5,
+    "isMainIndicator": true
+  }
+]
+

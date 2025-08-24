@@ -1,0 +1,46 @@
+name: equilibrium_game
+description: "Equilibrium: Guardiões da Homeostase - Jogo educativo sobre homeostase"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI Components
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  
+  # Animations
+  flutter_animate: ^4.2.0+1
+  
+  # Utilities
+  uuid: ^4.1.0
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/data/

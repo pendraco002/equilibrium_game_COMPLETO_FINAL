@@ -1,0 +1,42 @@
+[
+  {
+    "id": "glicemia",
+    "name": "Glicemia",
+    "description": "Sistema de controle dos níveis de açúcar no sangue",
+    "icon": "assets/icons/glucose.png",
+    "minValue": 0.0,
+    "maxValue": 400.0,
+    "normalMin": 70.0,
+    "normalMax": 100.0,
+    "unit": "mg/dL",
+    "isActive": true,
+    "order": 1
+  },
+  {
+    "id": "ph_sanguineo",
+    "name": "pH Sanguíneo",
+    "description": "Sistema de controle do equilíbrio ácido-base do sangue",
+    "icon": "assets/icons/ph.png",
+    "minValue": 6.8,
+    "maxValue": 7.8,
+    "normalMin": 7.35,
+    "normalMax": 7.45,
+    "unit": "pH",
+    "isActive": true,
+    "order": 2
+  },
+  {
+    "id": "temperatura",
+    "name": "Temperatura Corporal",
+    "description": "Sistema de termorregulação do corpo humano",
+    "icon": "assets/icons/temperature.png",
+    "minValue": 32.0,
+    "maxValue": 42.0,
+    "normalMin": 36.1,
+    "normalMax": 37.2,
+    "unit": "°C",
+    "isActive": true,
+    "order": 3
+  }
+]
+

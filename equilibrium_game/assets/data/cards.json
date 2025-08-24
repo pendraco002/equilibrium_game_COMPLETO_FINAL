@@ -1,0 +1,265 @@
+[
+  {
+    "id": "insulina",
+    "name": "Insulina",
+    "type": "HORMONE",
+    "rarity": "COMMON",
+    "description": "Hormônio que reduz os níveis de glicose no sangue",
+    "flavorText": "Produzida pelas células beta do pâncreas, a insulina é essencial para o controle da glicemia.",
+    "imageUrl": "assets/images/cards/insulina.png",
+    "iconUrl": "assets/icons/insulin.png",
+    "color": "#4CAF50",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "glucose_level": {
+        "change": -15,
+        "duration": 3
+      }
+    },
+    "conditions": {
+      "glucose_level": {
+        "min": 100
+      }
+    },
+    "category": "Sistema Endócrino",
+    "tags": ["diabetes", "insulina", "pâncreas", "glicose"]
+  },
+  {
+    "id": "glucagon",
+    "name": "Glucagon",
+    "type": "HORMONE",
+    "rarity": "COMMON",
+    "description": "Hormônio que aumenta os níveis de glicose no sangue",
+    "flavorText": "Produzido pelas células alfa do pâncreas, o glucagon mobiliza glicose quando necessário.",
+    "imageUrl": "assets/images/cards/glucagon.png",
+    "iconUrl": "assets/icons/glucagon.png",
+    "color": "#FF9800",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "glucose_level": {
+        "change": 20,
+        "duration": 2
+      }
+    },
+    "conditions": {
+      "glucose_level": {
+        "max": 70
+      }
+    },
+    "category": "Sistema Endócrino",
+    "tags": ["hipoglicemia", "glucagon", "pâncreas", "glicose"]
+  },
+  {
+    "id": "exercicio",
+    "name": "Exercício Físico",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Atividade física que consome glicose",
+    "flavorText": "O exercício aumenta a captação de glicose pelos músculos, ajudando no controle glicêmico.",
+    "imageUrl": "assets/images/cards/exercicio.png",
+    "iconUrl": "assets/icons/exercise.png",
+    "color": "#2196F3",
+    "energyCost": 2,
+    "cooldown": 1,
+    "isPlayable": true,
+    "effects": {
+      "glucose_level": {
+        "change": -10,
+        "duration": 4
+      }
+    },
+    "conditions": {},
+    "category": "Atividade Física",
+    "tags": ["exercício", "músculo", "metabolismo"]
+  },
+  {
+    "id": "bicarbonato",
+    "name": "Bicarbonato",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Tampão que neutraliza ácidos no sangue",
+    "flavorText": "O sistema tampão bicarbonato é o principal mecanismo de controle do pH sanguíneo.",
+    "imageUrl": "assets/images/cards/bicarbonato.png",
+    "iconUrl": "assets/icons/buffer.png",
+    "color": "#9C27B0",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "blood_ph": {
+        "change": 0.1,
+        "duration": 3
+      }
+    },
+    "conditions": {
+      "blood_ph": {
+        "max": 7.35
+      }
+    },
+    "category": "Sistema Tampão",
+    "tags": ["bicarbonato", "tampão", "acidose", "pH"]
+  },
+  {
+    "id": "hiperventilacao",
+    "name": "Hiperventilação",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Respiração acelerada que elimina CO2",
+    "flavorText": "A hiperventilação remove CO2 do sangue, aumentando o pH.",
+    "imageUrl": "assets/images/cards/hiperventilacao.png",
+    "iconUrl": "assets/icons/breathing.png",
+    "color": "#00BCD4",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "blood_ph": {
+        "change": 0.15,
+        "duration": 2
+      }
+    },
+    "conditions": {
+      "blood_ph": {
+        "max": 7.3
+      }
+    },
+    "category": "Sistema Respiratório",
+    "tags": ["respiração", "CO2", "alcalose", "pulmão"]
+  },
+  {
+    "id": "sudorese",
+    "name": "Sudorese",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Produção de suor para resfriar o corpo",
+    "flavorText": "A evaporação do suor remove calor do corpo, reduzindo a temperatura.",
+    "imageUrl": "assets/images/cards/sudorese.png",
+    "iconUrl": "assets/icons/sweat.png",
+    "color": "#607D8B",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "body_temp": {
+        "change": -1.5,
+        "duration": 3
+      }
+    },
+    "conditions": {
+      "body_temp": {
+        "min": 37.5
+      }
+    },
+    "category": "Termorregulação",
+    "tags": ["suor", "resfriamento", "temperatura", "pele"]
+  },
+  {
+    "id": "vasodilatacao",
+    "name": "Vasodilatação",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Dilatação dos vasos sanguíneos para perder calor",
+    "flavorText": "A vasodilatação aumenta o fluxo sanguíneo na pele, facilitando a perda de calor.",
+    "imageUrl": "assets/images/cards/vasodilatacao.png",
+    "iconUrl": "assets/icons/vasodilation.png",
+    "color": "#F44336",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "body_temp": {
+        "change": -1.0,
+        "duration": 4
+      }
+    },
+    "conditions": {
+      "body_temp": {
+        "min": 37.0
+      }
+    },
+    "category": "Sistema Circulatório",
+    "tags": ["vasos", "circulação", "calor", "pele"]
+  },
+  {
+    "id": "tremor",
+    "name": "Tremor/Calafrio",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Contrações musculares que geram calor",
+    "flavorText": "Os tremores são contrações musculares involuntárias que produzem calor.",
+    "imageUrl": "assets/images/cards/tremor.png",
+    "iconUrl": "assets/icons/shiver.png",
+    "color": "#795548",
+    "energyCost": 2,
+    "cooldown": 1,
+    "isPlayable": true,
+    "effects": {
+      "body_temp": {
+        "change": 1.2,
+        "duration": 3
+      }
+    },
+    "conditions": {
+      "body_temp": {
+        "max": 36.0
+      }
+    },
+    "category": "Sistema Muscular",
+    "tags": ["tremor", "calafrio", "músculo", "aquecimento"]
+  },
+  {
+    "id": "vasoconstricao",
+    "name": "Vasoconstrição",
+    "type": "ACTION",
+    "rarity": "COMMON",
+    "description": "Constrição dos vasos para conservar calor",
+    "flavorText": "A vasoconstrição reduz o fluxo sanguíneo na pele, conservando o calor corporal.",
+    "imageUrl": "assets/images/cards/vasoconstricao.png",
+    "iconUrl": "assets/icons/vasoconstriction.png",
+    "color": "#3F51B5",
+    "energyCost": 1,
+    "cooldown": 0,
+    "isPlayable": true,
+    "effects": {
+      "body_temp": {
+        "change": 0.8,
+        "duration": 4
+      }
+    },
+    "conditions": {
+      "body_temp": {
+        "max": 36.5
+      }
+    },
+    "category": "Sistema Circulatório",
+    "tags": ["vasos", "conservação", "frio", "circulação"]
+  },
+  {
+    "id": "rim_regulacao",
+    "name": "Regulação Renal",
+    "type": "ORGAN",
+    "rarity": "UNCOMMON",
+    "description": "Os rins regulam o pH eliminando ácidos",
+    "flavorText": "Os rins são fundamentais no controle do equilíbrio ácido-base a longo prazo.",
+    "imageUrl": "assets/images/cards/rim.png",
+    "iconUrl": "assets/icons/kidney.png",
+    "color": "#8BC34A",
+    "energyCost": 2,
+    "cooldown": 2,
+    "isPlayable": true,
+    "effects": {
+      "blood_ph": {
+        "change": 0.05,
+        "duration": 5
+      }
+    },
+    "conditions": {},
+    "category": "Sistema Urinário",
+    "tags": ["rim", "excreção", "ácido", "regulação"]
+  }
+]
+
